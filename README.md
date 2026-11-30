@@ -164,6 +164,19 @@ connected with, or endorsed by, SnapGene or Dotmatics.
 
 Version-specific changes are retained below. Earlier releases: [GitHub Releases](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases).
 
+<!-- gene-studio:release:1.1.50.29:begin published-at=2026-11-30T07:00:23.000Z -->
+### [1.1.50.29](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.29) — 2026-11-30
+
+# Gene Studio 1.1.50.29
+
+In-app updates that recover by themselves.
+
+- **Updates that could not start.** A copy that is missing its update settings — as the macOS build of 1.1.50.27 was — now writes its own and updates normally.
+- **A second way through on macOS.** If the download still fails, the same press hands the new build to macOS's own installer, which checks its signature and replaces the app.
+- **When both fail.** The update band says what to do before it says why, and puts **Open official downloads** beside the button.
+- **If you are on 1.1.50.27 for macOS.** That build cannot update itself. Install this version once from this page; in-app updates work again from then on.
+<!-- gene-studio:release:1.1.50.29:end -->
+
 <!-- gene-studio:release:1.1.50.28:begin published-at=2026-11-27T18:16:19.000Z -->
 ### [1.1.50.28](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.28) — 2026-11-27
 
