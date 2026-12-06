@@ -164,6 +164,19 @@ connected with, or endorsed by, SnapGene or Dotmatics.
 
 Version-specific changes are retained below. Earlier releases: [GitHub Releases](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases).
 
+<!-- gene-studio:release:1.1.50.30:begin published-at=2026-12-06T11:34:11.000Z -->
+### [1.1.50.30](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.30) — 2026-12-06
+
+# Gene Studio 1.1.50.30
+
+The licence can be read where it is asked for.
+
+- **The licence is in the application.** Earlier builds said the terms were in LICENSE and did not carry the file. It ships now, and the window that asks for a licence opens it with **Read the licence**.
+- **What a copy is for, said beside the button.** The request window states it in one sentence above the two buttons that ask, and the request itself carries the same line. There is nothing to tick.
+- **One addition to the terms.** Clause 2f: a copy is not for building or improving a product that competes with Gene Studio. Research, teaching and study are unchanged.
+- **A dependency fix.** The library the updater uses to read its settings is brought up to its patched version.
+<!-- gene-studio:release:1.1.50.30:end -->
+
 <!-- gene-studio:release:1.1.50.29:begin published-at=2026-11-30T07:00:23.000Z -->
 ### [1.1.50.29](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.29) — 2026-11-30
 
