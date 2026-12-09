@@ -164,6 +164,19 @@ connected with, or endorsed by, SnapGene or Dotmatics.
 
 Version-specific changes are retained below. Earlier releases: [GitHub Releases](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases).
 
+<!-- gene-studio:release:1.1.50.31:begin published-at=2026-12-09T06:40:27.000Z -->
+### [1.1.50.31](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.31) — 2026-12-09
+
+# Gene Studio 1.1.50.31
+
+A two-row Windows header that keeps menus and open plasmid tabs apart, and a complete methylation-assay primer pipeline in Methylation.
+
+- **Windows menu bar and plasmid tabs.** On Windows, the application menu (`File` through `Window`) and window controls now sit in a dedicated 36 px title bar above the document-tab rail — matching macOS — so multiple open constructs keep the full width of the window instead of colliding with the menus.
+- **MethREfinder assay primer pipeline.** Selecting a methylation-sensitive restriction enzyme and motif placement now walks through primer design and digest readout directly inside Methylation, with one-click switching to native plasmid overlaps.
+- **Broader IUPAC coverage and accurate overlap counts.** Degenerate-IUPAC restriction enzymes carry 695 REBASE per-experiment methylation measurements, actionable blocked or impaired placements rank ahead of cut sites, and plasmid overlap counts report native host-methylated sites accurately.
+- **Web viewer clarity.** Design controls remain locked in the genestudio.app/app viewer with clear desktop availability labels.
+<!-- gene-studio:release:1.1.50.31:end -->
+
 <!-- gene-studio:release:1.1.50.30:begin published-at=2026-12-06T11:34:11.000Z -->
 ### [1.1.50.30](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.30) — 2026-12-06
 
