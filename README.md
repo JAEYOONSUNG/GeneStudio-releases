@@ -164,6 +164,19 @@ connected with, or endorsed by, SnapGene or Dotmatics.
 
 Version-specific changes are retained below. Earlier releases: [GitHub Releases](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases).
 
+<!-- gene-studio:release:1.1.50.32:begin published-at=2026-12-12T00:39:08.000Z -->
+### [1.1.50.32](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.32) — 2026-12-12
+
+# Gene Studio 1.1.50.32
+
+Built-in local MCP integration for authorized accounts with 21 sequence-workbench tools, human-reviewed edit proposals, and paired-gene qualifier inheritance.
+
+- **Local MCP server and native bridge.** Authorized accounts can pair Gene Studio with Claude Desktop, Claude Code, Codex, or Cursor over a localhost-only mutual-HMAC bridge installed outside the app bundle, with explicit per-tab sharing and zero disk-write tools.
+- **Deterministic DNA analysis and design tools.** AI clients can inspect shared constructs, translate regions, scan ORFs, search IUPAC DNA and protein motifs, call Sanger variants and CDS consequences, fold RNA/DNA secondary structures with SeqFold, analyze primers and PCR amplicons, score CRISPR guides, and design Gibson assembly primers directly through Gene Studio's engine.
+- **Human-reviewed edit proposals with single-step Undo.** Sequence replacements, feature edits, and primer additions proposed over MCP queue in a diff review panel and never mutate open constructs until approved.
+- **Paired gene folding and stability fixes.** GenBank records carrying paired `gene` and `CDS`/`mRNA` entries now fold cleanly with display qualifiers inherited onto the coding feature, and transient closed-pipe `WebFrameMain` writes no longer raise uncaught desktop exceptions.
+<!-- gene-studio:release:1.1.50.32:end -->
+
 <!-- gene-studio:release:1.1.50.31:begin published-at=2026-12-09T06:40:27.000Z -->
 ### [1.1.50.31](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.31) — 2026-12-09
 
