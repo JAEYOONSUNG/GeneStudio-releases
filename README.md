@@ -164,6 +164,19 @@ connected with, or endorsed by, SnapGene or Dotmatics.
 
 Version-specific changes are retained below. Earlier releases: [GitHub Releases](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases).
 
+<!-- gene-studio:release:1.1.50.33:begin published-at=2026-12-12T23:27:07.000Z -->
+### [1.1.50.33](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.33) — 2026-12-12
+
+# Gene Studio 1.1.50.33
+
+Built-in in-app AI assistant panel with official subscription Browser OAuth and OS-Keychain API keys alongside external local MCP clients.
+
+- **Docked in-app AI assistant (`Ask AI`).** Analyze shared constructs, run restriction digests with Dam/Dcm/EcoKI methylation, inspect ORFs and Sanger mutations, design primers and CRISPR guides, and review Diff edit proposals directly inside a docked side panel without leaving Gene Studio.
+- **Official Browser OAuth sign-in.** Researchers can authorize their existing Claude (Anthropic) or OpenAI Codex (ChatGPT) subscriptions through official browser OAuth flows from Settings → AI / MCP or directly from the chat panel, executing strictly sandboxed against Gene Studio's local MCP tools with zero shell or filesystem access.
+- **OS-Keychain encrypted personal API keys.** Supports direct multi-turn tool calling with personal Anthropic Claude, OpenAI, and Google Gemini API keys encrypted locally via the operating system keychain.
+- **Unified entitlement and audit controls.** Both external MCP clients and the built-in AI assistant share the same signed MCP entitlement gate, explicit per-tab sharing, Diff review with single-step Undo, instant revocation kill-switch, and local audit log.
+<!-- gene-studio:release:1.1.50.33:end -->
+
 <!-- gene-studio:release:1.1.50.32:begin published-at=2026-12-12T00:39:08.000Z -->
 ### [1.1.50.32](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.32) — 2026-12-12
 
