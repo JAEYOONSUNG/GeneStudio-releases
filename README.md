@@ -164,6 +164,18 @@ connected with, or endorsed by, SnapGene or Dotmatics.
 
 Version-specific changes are retained below. Earlier releases: [GitHub Releases](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases).
 
+<!-- gene-studio:release:1.1.50.34:begin published-at=2026-12-13T02:50:35.000Z -->
+### [1.1.50.34](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.34) — 2026-12-13
+
+# Gene Studio 1.1.50.34
+
+AI constellation icons, live reactive AI threads motion when active, workspace tab-bar `AI Assistant` toggle, and per-provider AI brand color indicators.
+
+- **Clear AI icons and workspace `AI Assistant` tab.** Added dedicated AI constellation icons to the top-right **Ask AI** and **AI / MCP** controls as well as a new **AI Assistant** drawer toggle beside **History**, **Record**, and **How it works** in the construct view tab bar.
+- **Live reactive AI threads when active.** When the AI assistant or local MCP server is turned on, silky multi-strand reactive threads animate across the active buttons and the **Gene Studio AI** header in the active provider's signature palette — breathing calmly while idle, rippling as you type, surging while executing DNA analysis tools or streaming replies, and pausing completely (`0%` CPU) when closed or under reduced-motion settings.
+- **At-a-glance AI brand color system.** The **AI Assistant** tab, **Ask AI** button, docked panel header, active badge (`Claude`, `Codex`, `OpenAI`, `Gemini`), provider dropdown options, Settings rows, and per-message conversation cards subtly reflect each AI family's palette — warm terracotta for Claude, jade-emerald for OpenAI / Codex, and indigo-blue for Google Gemini — calibrated for WCAG AA contrast across light and dark themes.
+<!-- gene-studio:release:1.1.50.34:end -->
+
 <!-- gene-studio:release:1.1.50.33:begin published-at=2026-12-12T23:27:07.000Z -->
 ### [1.1.50.33](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.33) — 2026-12-12
 
