@@ -164,6 +164,17 @@ connected with, or endorsed by, SnapGene or Dotmatics.
 
 Version-specific changes are retained below. Earlier releases: [GitHub Releases](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases).
 
+<!-- gene-studio:release:1.1.50.36:begin published-at=2026-12-14T16:38:21.000Z -->
+### [1.1.50.36](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.36) — 2026-12-14
+
+# Gene Studio 1.1.50.36
+
+Authentic multi-color OpenAI Codex and 4-color Google Gemini vector icons and brand palettes.
+
+- **Official OpenAI Codex icon and indigo palette.** Updated the OpenAI Codex vector mark across Settings → AI / MCP, the top rail, the workspace **AI Assistant** tab, the provider selector, and chat headers to the official lavender-to-cobalt-indigo gradient cloud (`#B1A7FF` → `#6D8EFF` → `#353DFF`) with a crisp white `>_` terminal prompt and its own distinct indigo brand accent, separate from OpenAI's monochrome blossom icon.
+- **Official 4-color Google Gemini aurora icon.** Updated the Google Gemini mark to the official rounded-tip 4-color Google AI sparkle (`#3186FF` blue, `#08B962` green, `#F94543` red, and `#FABC12` yellow).
+<!-- gene-studio:release:1.1.50.36:end -->
+
 <!-- gene-studio:release:1.1.50.35:begin published-at=2026-12-14T01:32:44.000Z -->
 ### [1.1.50.35](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.35) — 2026-12-14
 
