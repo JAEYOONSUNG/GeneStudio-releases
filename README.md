@@ -164,6 +164,18 @@ connected with, or endorsed by, SnapGene or Dotmatics.
 
 Version-specific changes are retained below. Earlier releases: [GitHub Releases](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases).
 
+<!-- gene-studio:release:1.1.50.35:begin published-at=2026-12-14T01:32:44.000Z -->
+### [1.1.50.35](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.35) — 2026-12-14
+
+# Gene Studio 1.1.50.35
+
+Dedicated Licence settings tab with prominent Machine ID readout, official AI and MCP vector brand marks, and right-aligned Settings controls.
+
+- **Dedicated Licence tab and Machine ID card.** Extracted **Licence** into its own Settings category above **AI / MCP** and **About & privacy**, presenting this computer's 12-character **Machine ID** in a high-contrast monospaced card with a one-click **Copy Machine ID** button alongside structured licence status, extension checks, referral invitations, and pricing details.
+- **Official AI and MCP brand icons.** Replaced generic color dots across Settings → AI / MCP, the docked **Gene Studio AI** panel, the AI provider dropdown, conversation message headers, the workspace **AI Assistant** tab, and the top-rail **Ask AI** / **AI / MCP** controls with official vector SVG marks for Claude, Claude Code, OpenAI Codex, OpenAI, Google Gemini, Cursor, and Model Context Protocol.
+- **Flush right-aligned Settings rows.** Right-aligned action buttons across Settings → Licence, Settings → AI / MCP, and Settings → About & privacy along a consistent right edge in both light and dark themes.
+<!-- gene-studio:release:1.1.50.35:end -->
+
 <!-- gene-studio:release:1.1.50.34:begin published-at=2026-12-13T02:50:35.000Z -->
 ### [1.1.50.34](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.34) — 2026-12-13
 
