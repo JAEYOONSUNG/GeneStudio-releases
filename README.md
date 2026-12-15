@@ -164,6 +164,19 @@ connected with, or endorsed by, SnapGene or Dotmatics.
 
 Version-specific changes are retained below. Earlier releases: [GitHub Releases](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases).
 
+<!-- gene-studio:release:1.1.50.37:begin published-at=2026-12-15T02:21:17.000Z -->
+### [1.1.50.37](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.37) — 2026-12-15
+
+# Gene Studio 1.1.50.37
+
+Animated Perlin silk-thread AI ring emblem & multi-filament Threads wave, automatic Machine ID pre-fill on account pairing, multi-account AI pairing support, and cleaner About & Licence layout.
+
+- **Animated silk-thread AI ring emblem & multi-filament Threads ribbon.** Replaced the provider-specific icon on the workspace **AI Assistant** tab, top-rail **Ask AI** button, and **Gene Studio AI** header title with a supersampled, continuously flowing **Silk-Thread Ring** (15 gossamer 2D-Perlin contour filaments converging at an orbiting focal arc and parting softly across an open center in low-saturation graphite/slate-mist tones, reacting dynamically to hover, typing, and active AI turns), alongside an upgraded 42-filament Perlin silk **Threads** wave bar.
+- **Automatic Machine ID & Platform pre-fill during `Pair account…`.** Clicking **Pair account…** in **Settings → AI / MCP** (or entering a pairing code on `genestudio.app/account/#mcp`) now automatically pre-fills this computer's 12-character **Machine ID** and **Platform** across sign-in, sign-up, OAuth, and re-authentication, including both the **Local AI / MCP devices** readout and **A licence for this computer**.
+- **One personal AI account across multiple Gene Studio accounts.** Clarified and streamlined switching between multiple Gene Studio accounts (`Switch Gene Studio account…` with paired email readout) while keeping local Claude/Codex Browser OAuth sessions, OS Keychain API keys, and MCP bridges completely independent and signed in.
+- **Dedicated `Licence & Machine ID` card & cleaner contact actions in `About & privacy`.** Extracted the Licence shortcut in **Settings → About & privacy** into its own high-visibility **Licence & Machine ID** card (**Open Licence**), moved **Copy** directly beside `genestudio.help@gmail.com`, and placed **Report or Ask** flush on the right.
+<!-- gene-studio:release:1.1.50.37:end -->
+
 <!-- gene-studio:release:1.1.50.36:begin published-at=2026-12-14T16:38:21.000Z -->
 ### [1.1.50.36](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.36) — 2026-12-14
 
