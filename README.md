@@ -164,6 +164,18 @@ connected with, or endorsed by, SnapGene or Dotmatics.
 
 Version-specific changes are retained below. Earlier releases: [GitHub Releases](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases).
 
+<!-- gene-studio:release:1.1.50.38:begin published-at=2026-12-20T06:01:30.000Z -->
+### [1.1.50.38](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.38) — 2026-12-20
+
+# Gene Studio 1.1.50.38
+
+Safari-style Related Tabs & collapsible Tab Groups with live plasmid-map previews, plus tactile cylindrical wheel sliders and segmented toggles for licence applications.
+
+- **Safari-style Related Tabs & collapsible Tab Groups with live construct previews.** Upgraded the document tab bar with rounded Safari capsule pills, automatic biological/project related-tab detection (**vector/construct family stems**, **cloning & assembly lineage**, **multi-contig files**, **project folders**, and **annotated organisms**), an inline **`N ⌄`** related/group pill on the active tab, and a frosted-glass **Related tabs / Tab group / Tab overview** popover showing live 16:10 circular and linear construct map thumbnails (`miniMapSVG`), one-click **+ Organize** and **Auto-organize**, collapsible group pills, inline group renaming, and color accents persisted across workspace restarts.
+- **Tactile Country & Research Institution snap-wheel sliders.** Upgraded licence applications in both the desktop **Licence Gate** and `genestudio.app/account/` (**A licence for this computer**, **Create an account**, and **Profile**) with cylindrical 5-row vertical snap-wheels (`→` center detent, circular flag/ISO badges, click-to-snap neighbor rows, `▲ / ▼` steppers, pointer/touch drag, smart non-trapping wheel detents, quick-toggle country hub pills, and live Korean/English type-ahead search).
+- **Country-linked institution filtering & segmented Affiliation / Platform toggles.** Selecting a country automatically filters the **Lab / institution** wheel to institutions in that country (with a one-tap **In country / All** toggle and custom lab entry), while replacing dropdown menus for **What this is for** (**Student**, **Academic**, **Company**) and **Platform** (**macOS**, **Windows**, **Linux**) with one-tap segmented toggle pills and automatic profile sync on `genestudio.app`.
+<!-- gene-studio:release:1.1.50.38:end -->
+
 <!-- gene-studio:release:1.1.50.37:begin published-at=2026-12-15T02:21:17.000Z -->
 ### [1.1.50.37](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.37) — 2026-12-15
 
