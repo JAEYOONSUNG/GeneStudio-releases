@@ -1,0 +1,21 @@
+{
+  "channel": "test",
+  "version": "1.1.50-rust.1",
+  "tag": "v1.1.50-rust.1-test",
+  "mac": {
+    "version": "1.1.50-rust.1",
+    "asset": "GeneStudio-Rust-1.1.50-rust.1-mac-arm64.dmg",
+    "label": "Apple silicon · Test"
+  },
+  "win": {
+    "version": "1.1.50-rust.1",
+    "asset": "GeneStudio-Rust-1.1.50-rust.1-win-x64-portable.zip",
+    "label": "64-bit ZIP · Test"
+  },
+  "linux": {
+    "version": "1.1.50-rust.1",
+    "asset": "GeneStudio-Rust-1.1.50-rust.1-linux-x86_64.AppImage",
+    "deb": "GeneStudio-Rust-1.1.50-rust.1-linux-amd64.deb",
+    "label": "AppImage · Test"
+  }
+}
