@@ -164,6 +164,27 @@ connected with, or endorsed by, SnapGene or Dotmatics.
 
 Version-specific changes are retained below. Earlier releases: [GitHub Releases](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases).
 
+<!-- gene-studio:release:1.1.50.39:begin published-at=2027-01-02T16:33:02.000Z -->
+### [1.1.50.39](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.39) — 2027-01-02
+
+# Gene Studio 1.1.50.39
+
+Licence keys from a genestudio.app account, Benchling, a new look, and a new set of colours for features and primers.
+
+- **Licence keys.** A genestudio.app account can start a 30-day trial and receive a licence key. One key works on two computers. After its last check the application opens for up to 3 days without internet.
+- **Licences received by e-mail.** These keep working as they are. You do not need a key.
+- **Benchling.** In the desktop app, send a map to Benchling and bring sequences back: sign in inside Gene Studio, use the browser you are already signed in to, or save an API key. You can also paste a Benchling share link, and Auto-Sync mirrors a map to a folder on your computer after each edit. With an API key saved, it also sends a map linked to a Benchling sequence to Benchling. If the copy there has changed, you are asked before it is overwritten, and a file arriving in Downloads is taken in only after you say yes. A download from the Benchling window no longer replaces a file of yours that has the same name.
+- **A new look.** Menus, buttons and windows share one typeface, Pretendard GOV, and one set of line icons, Hugeicons. Sequences and coordinates keep their fixed-width letters. In Settings, under General & appearance, choose the colour of buttons, borders and focus rings from five presets or enter your own. Reset colour brings the original back. Feature colours and warnings do not change with it.
+- **Colours.** The feature and primer windows share one colour panel with six palettes, including Okabe–Ito for colour-blind readers, a hex field and an opacity slider. Opacity is kept when a map is saved as GenBank or SnapGene and opened again in Gene Studio.
+- **Maps.** Pressing an enzyme name on the linear map selects its recognition site. The linear map numbers more of its ruler, and the zoom slider under the drawing now works there too.
+- **Sequence view.** A selection can start from the margin beside a row, and a double-click on an enzyme name opens its card.
+- **Tabs.** The tab overview button stays in view beside Close all when many constructs are open.
+- **Phones and tablets.** In the web viewer, press and hold on the sequence, then drag, and the selection follows your finger. Dialogs and tables fit small screens better.
+- **Strain names.** The species is written in full, as in *Escherichia coli* K-12 MG1655, where earlier versions said *E. coli*. Names that are only a code, such as DH5α, stay as they are.
+- **Strain DB.** Opening it shows a strain at once: its genome, codon usage, tRNA, RBS and R–M counts. Pressing a strain in the list opens those figures first, and entries that describe DNA rather than a strain say so. Its windows are more compact, with thirteen strains in view at once on a laptop screen. Saved DNMB reports are included for seven more reference genomes.
+- **GenBank export.** Long notes no longer gain an extra space where a line wraps.
+<!-- gene-studio:release:1.1.50.39:end -->
+
 <!-- gene-studio:release:1.1.50.38:begin published-at=2026-12-20T06:01:30.000Z -->
 ### [1.1.50.38](https://github.com/JAEYOONSUNG/GeneStudio-releases/releases/tag/v1.1.50.38) — 2026-12-20
 
